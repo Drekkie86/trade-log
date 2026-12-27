@@ -26,6 +26,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
+2026-12-27 · [Three mechanisms 01](../research/three_mechanisms_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. Earnings jump frequency predictable across issuers but no improvement on implied benchmark. Call gains concentrated in banks, severe exit censoring. Neither continuation nor reversal proxy cleared uncertainty gates. Separate 2026 check inconclusive. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
