@@ -1,0 +1,22 @@
+# A3 · Original signal dates and issuer evidence
+
+All 12 selected issuers reported higher quarterly revenue than one year earlier, using the issuer's own definitions. This is a retrospective check of selected events. Year-on-year growth is distinct from a revenue surprise relative to the forecast available at decision time. A historical consensus series on a consistent accounting basis is absent. Guidance and business mix below are qualitative checks, never selection inputs. A rejected exit is not proof of an economic loss.
+
+| Report date and release | Year-on-year quarterly revenue | What the report clarifies | Original disposition |
+|---|---|---|---|
+| [2023-07-25 GE](https://www.ge.com/news/press-releases/ge-announces-second-quarter-2023-results) | +18% reported | Aerospace demand and services contributed. Management raised guidance. | Rejected exit |
+| [2023-08-30 Salesforce](https://www.salesforce.com/news/press-releases/2023/08/30/fy24-q2-earnings/?bc=OTH) | +11% | Subscription growth accompanied higher full-year sales and margin guidance. Next-day reaction. | Rejected exit |
+| [2023-10-17 Bank of America](https://www.sec.gov/Archives/edgar/data/70858/000007085823000264/bac09302023ex992.htm) | +3% | Earnings rose faster than revenue. | Positive |
+| [2024-01-16 Goldman Sachs](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2023-q4-results.pdf) | +7% | Asset and wealth management and platform growth offset weaker banking and markets revenue. | Rejected exit |
+| [2024-04-16 Morgan Stanley](https://www.morganstanley.com/about-us-ir/shareholder/1q2024.pdf#page=1) | 15.1 vs 14.5 billion USD | Asset management fees benefited from the market backdrop. | Rejected exit, qualified next session |
+| [2024-05-16 Walmart](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-24-000088/earningsreleasefy25q1.htm) | +6% | Operating income grew faster than revenue. The issuer updated its outlook. | Positive |
+| [2024-07-16 Morgan Stanley](https://www.morganstanley.com/about-us-ir/shareholder/2q2024.pdf#page=1) | 15.0 vs 13.5 billion USD | Equities contributed to institutional securities strength. | Rejected exit |
+| [2024-10-15 Goldman Sachs](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2024-q3-results.pdf) | +7% | Investment banking fees rose 20%. Credit provisions rose from 7 to 397 million USD. | Positive |
+| [2025-01-15 Goldman Sachs](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2024-q4-results.pdf) | +23% | Broad segment growth led by banking and markets. | Negative |
+| [2025-04-14 Goldman Sachs](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q1-results.pdf) | +6% | Equities revenue grew 27%. Provisions fell from 318 to 287 million USD. | Positive |
+| [2025-07-16 Goldman Sachs](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q2-results.pdf) | +15% | Banking and markets growth offset softer asset and wealth revenue. Provisions increased. | Rejected exit |
+| [2025-10-15 Bank of America](https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-25-000390/0000070858-25-000390.pdf#page=123) | +11% | Higher net interest income, lower provisions year on year. | Negative |
+
+**Data checks.** The October 2024 Goldman record shows EPS 9.02 in the historical surprise panel. [The issuer](https://www.goldmansachs.com/pressroom/press-releases/2024/2024-10-15-q3-results) reported 8.40 diluted EPS and separately quantified a 0.62 reduction for selected items. The sum reconciles, without verifying the exact basis of the analyst estimate. Either figure would clear the threshold using the displayed estimate of 7.31. Do not mix bases. Bank of America in October 2023 was very close to the threshold. Its vendor surprise was 10.05% but 0.90 / 0.82 − 1 using rounded values is 9.76%. We kept the frozen vendor field.
+
+**Unrelated catalysts.** During the Goldman windows, 6 November 2024 was a [broad post-election bank rally](https://www.kitco.com/news/off-the-wire/2024-11-06/banks-small-caps-trump-win-sparks-big-rally-stocks) and 12 May 2025 saw a [market rally on US–China tariff news](https://www.investing.com/news/stock-market-news/us-stock-futures-jump-as-uschina-trade-standoff-thaws-4038069). These dates coincide with the strongest stock sessions in the respective holds. They supply competing explanations, not causal estimates. No event was removed from the primary results.
