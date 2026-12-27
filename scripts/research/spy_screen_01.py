@@ -70,9 +70,9 @@ def select(q,t,S,dte):
     for (e,k,r),v in q.items():
         if r!='CALL' or not (21<=dte[e]<=42 and S<k<1.45*S and quality(v,t)): continue
         cost=round(v['ask']*100+2,2)
-        if 50<=cost<=150: choices.append((abs(dte[e]-30),e,abs(cost-100),-v['volume'],k))
+        if 50<=cost<=150: choices.append((abs(dte[e]-30),abs(cost-100),-v['volume'],k,e))
     if choices:
-        _,e,_,_,k=min(choices)
+        _,_,_,k,e=min(choices)
         return e,k,'CALL'
 
 def quarter(t):
@@ -160,7 +160,7 @@ def replay(base,out):
         if key:
             exp,k,_=key
             assert exp in idx and idx[exp]-1>i+1
-            z.update(expiry=exp,strike=k,dte=dte[exp],bucket=(dte[exp]-21)//7)
+            z.update(expiry=exp,strike=k,dte=dte[exp],bucket=min(2,(dte[exp]-21)//7))
             pending=z,key
     assert not exits and not pending
     writecsv(out/'ledger.csv',rows)
