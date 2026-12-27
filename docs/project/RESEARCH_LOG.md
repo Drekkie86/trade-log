@@ -9,6 +9,7 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 | R-003 | Reprice the corrected V2 picks under more favorable costs | Diagnostic, not independent evidence | Zero commission and zero slippage did not make results positive; mid-fill/zero-commission OOS -$2,640. Closing record; `scripts/cost_diagnostic.py`. |
 | R-004 | Earnings-event or fewer-leg variants | Not run | Mentioned as unexecuted in closing record. No edge inferred. |
 | R-005 | [SPY screen 01](../research/spy_screen_01/RESULTS.md), H1–H6, 27 December 2026 | EXPLORATORY, no advancement | 686 sessions, 554 unconditional simulated fills. All six means negative outside March–April 2026. See [frozen protocol](../research/spy_screen_01/PROTOCOL.md). |
+| H1-48 | [Shared cash recovery replay](../research/h1_universe_01/RESULTS.md) | Exploratory, fragile | 35 sequential positions. One winner exceeded total net. Random priority median below cash. |
 
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
