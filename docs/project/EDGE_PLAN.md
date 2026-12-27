@@ -4,6 +4,10 @@
 
 **Our first research goal is to demonstrate one repeatable, commercially meaningful edge after costs.** The [commercial mission](MISSION.md) remains the reason for doing the work. No current strategy meets this standard. G0 is read-only and D-001 remains in force.
 
+## Research priority after [Natenberg](NATENBERG.md)
+
+Drop 0–7 DTE as a standalone priority. Preserve the [short-dated evidence](SHORT_DATED_REVIEW.md). Return to the difficult judgement below. First check whether the timing of a potential recovery can be reconstructed from public evidence and whether existing data cover that horizon. Compare the same forecast with cash, shares and feasible defined-risk options. A short expiry can qualify only through the event timing and price. No experiment is activated.
+
 ## Strategy statement
 
 Search for situations where the market must make a difficult judgement and where Christiania has a specific, testable reason to make a better forecast. Use public evidence, historical base rates and competing scenarios to estimate the distribution of outcomes by a defined date. Compare it with the price of obtaining exposure. Prioritise opportunities with limited contractual downside, substantial upside and enough capacity to earn meaningful cash at the intended scale. Stand aside when the advantage disappears under credible assumptions.
