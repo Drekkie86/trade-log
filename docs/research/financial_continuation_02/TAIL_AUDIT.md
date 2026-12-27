@@ -1,0 +1,9 @@
+# A3 sensitivity · descriptive follow-up only
+
+The frozen screen found 12 raw gains of at least 15% among 215 strong beats in additional financial stocks during the late period, vs 2 in 266 mild beats. It failed its mean and cost tests. This prompted the following scrutiny before reading individual tail labels. Do not promote a secondary outcome.
+
+Keep the same arms, horizon and time boundaries. For 15% upside and downside contrast the event counts, number of quarters and issuers, early period, exclusion of 2020, omission of largest contributor quarter, exclusion of each issuer, and broad financial-sector gain on those dates. Repeat the late descriptive count for original-panel financials. Compare excess of actual move beyond +15% of entry price, including zeros. No option valuation.
+
+Two post-result diagnostics for late additions: (1) compare strong beats against nearest other added financial stock on same day, matching by absolute log ratio of prior 60-session daily return SD through the day before the reaction, positive prices, complete horizons. Exclude the event company and other firms with earnings on the same reaction date. Allow matching with replacement, tie alphabetical. Report their outcomes and number with no match. (2) Compare strong and mild within common calendar year and prior volatility tercile, equal event weighting by smaller arm per cell. These are descriptive controls and need not match industry, reaction size or option prices. No inference from post-selection significance.
+
+Local accounting reconciliation: retain A1's first eligible reaction index 2 and identify the additional row at index 1 in the first audit. Check instrument adjustment anomalies, duplicate key handling, quote vs daily trade-range direction and market breaks for all winners. Only audit. Do not discard winners or reinterpret a likelihood of execution.
