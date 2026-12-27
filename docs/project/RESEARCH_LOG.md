@@ -10,6 +10,7 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 | R-004 | Earnings-event or fewer-leg variants | Not run | Mentioned as unexecuted in closing record. No edge inferred. |
 | R-005 | [SPY screen 01](../research/spy_screen_01/RESULTS.md), H1–H6, 27 December 2026 | EXPLORATORY, no advancement | 686 sessions, 554 unconditional simulated fills. All six means negative outside March–April 2026. See [frozen protocol](../research/spy_screen_01/PROTOCOL.md). |
 | H1-48 | [Shared cash recovery replay](../research/h1_universe_01/RESULTS.md) | Exploratory, fragile | 35 sequential positions. One winner exceeded total net. Random priority median below cash. |
+| H1-48-S | [Selection attribution](../research/h1_universe_01/SELECTION_RESULTS.md) | Exploratory, inconclusive | Better entry qualification, no robust incremental return. |
 
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
