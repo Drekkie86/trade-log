@@ -1,0 +1,17 @@
+# Opportunity inventory · IDEA only · 27 December 2026
+
+Separate from H1. Apply Retail Options Trading chapters 12 (pp. 153–168) and 13 (pp. 171–184). Define normal behaviour first, identify incentives, test the underlying effect before choosing an option. No cached names, H1 returns or calibration used. Ranking reflects observability of the mechanism and likely implementation burden. No candidate has established positive net expectancy.
+
+## 1. Information transfer from customers to suppliers
+
+High information costs and cross-pollination. Freeze public customer relationships as disclosed before the event, including discontinued links. After a large customer's unexpected forward demand revision, an exposed supplier may adjust with a lag because traders focus on the reporter and mapping segment exposure takes work. The counterparty may instead know that pricing pressure absorbs demand growth. Use the first tradable quote after public guidance and compare five-session sector-adjusted supplier returns with peers without that link and same-firm neutral events. Sort by disclosed revenue dependence. Require increasing signed response with exposure and no comparable response in randomly reassigned links. Exclude overlapping own results. Stop if repricing completes before entry, disappears after sector controls or is already reflected in executable option asks. Requires timestamped filings, guidance expectations, revisions, historical listings, quotes and event clocks. Prior research on stock links, not this options thesis: [Cohen and Frazzini](https://pages.stern.nyu.edu/~afrazzin/pdf/Economic%20Links%20and%20Predictable%20Returns%20-%20Cohen%20and%20Frazzini.pdf).
+
+## 2. Benchmark reconstitution pressure
+
+Liquidity spikes. Tracking funds may accept temporary impact at an effective closing auction to reduce tracking error. Test opposite-signed next-session reversal after large predicted passive demand or supply relative to volume. Use published changes known before close, first feasible post-auction entry and liquidity-matched near misses plus ordinary closes. Require stronger reversal under larger predicted pressure. Kill if the auction captures it all, permanent information explains it, or spreads and overnight risk consume it. Need vintage announcements, weights, tracking assets, auction and following quotes, delistings and corporate actions. [Example effective-date notice](https://research.ftserussell.com/products/index-notices/home/getnotice?id=2607260).
+
+## 3. Scheduled covered-call rolls
+
+Granularity and derivative pricing. Mandated call sellers may concentrate supply at a published strike and window. Compare target strike residual implied volatility relative to surrounding strikes and maturities before, during and after the roll against matched non-roll days. Test whether post-window ask to later bid recovers after delta hedging and costs. Need actual product flow evidence, historical benchmark rules, synchronized intraday quotes and hedging prices. Index calculation alone proves no actual order. Reject if pressure is anticipated, also present on placebo days, only visible at midpoints or inaccessible at single-lot scale. [Example conditional roll methodology](https://cdn.cboe.com/resources/indices/governance/BXMVM_Methodology.pdf).
+
+Before any experiment, inventory lawful access and estimate event frequency, costs, lot size and attainable net euros. Preregister one primary outcome and economic hurdle, reserve later independent events and test clustering by event. No purchases or activation.

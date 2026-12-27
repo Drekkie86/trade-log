@@ -18,6 +18,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 
 2026-12-27 · [Four screens](../research/h1_four_groups_01/RESULTS.md) · EXPLORATORY FAIL. Confirmed pullback fails matched and shared-account gates. D-001 stands.
 
+2026-12-27 · [Day limit](../research/h1_day_limit_01/RESULTS.md) · EXPLORATORY FAIL. Larger path dependent on AMD. Three independent mechanism ideas documented only. D-001 stands.
+
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
