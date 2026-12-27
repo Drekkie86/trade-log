@@ -1,6 +1,6 @@
 # Short-dated research review · 27 December 2026
 
-G0 evidence review under [the edge plan](EDGE_PLAN.md). No purchase, deployment or trading. D-001 stands. No new backtest or independent confirmation. Keep one proposed research question.
+G0 evidence review under [the edge plan](EDGE_PLAN.md). No purchase, deployment or trading. D-001 stands. No new backtest or independent confirmation. Park the entire 0–7 DTE workstream. Preserve the earnings question below for reference only. The [Natenberg review](NATENBERG.md) explains the conditions for reconsideration.
 
 ## Which earnings moves are underpriced?
 
@@ -10,7 +10,7 @@ G0 evidence review under [the edge plan](EDGE_PLAN.md). No purchase, deployment 
 
 **Before approval.** Inventory previously authorised chains, publication timestamps, historical calendars, prior close-to-close reactions and actual expirations. Count whole pairs at synchronised asks plus costs, including rejected events. If coverage is missing stop there. For later preregistration reproduce the prior-quarter sort with no hindsight, record a decision cutoff before entry, then use a subsequent actionable quote. Exclude releases with ambiguous timing. Fix tie-breaks, trading delay, matched DTE, sector, liquidity and premium controls, shared cash and cost hurdles. Exit at executable bids next session before any exercise cutoff. Include no fills and halted positions. Score forecast versus a pooled baseline, then separately require net cash above cash and matched alternatives, including uncertainty clustered by issuer and announcement week. Challenge without largest winner and on untouched prospective data. One-lot feasibility and enough independent observations are mandatory. Never use a realised event to choose direction.
 
-Sinclair and Mack supply the reference class and commercial test. Mai motivates testing the odds of a large payoff. Thorp motivates independent verification of every multiplier and unit. For an early exit reprice both legs over spot, elapsed time and post-announcement volatility/skew scenarios. Attribute the effects of direction, curvature, volatility and decay, then reconcile to observed bids. A correct magnitude forecast can still lose money. These are project proposals. Full review of [Natenberg 1994](https://books.google.com/books?id=u_Fx7Mni17oC) is pending source access.
+Sinclair and Mack supply the reference class and commercial test. Mai motivates testing the odds of a large payoff. Thorp motivates independent verification of every multiplier and unit. For an early exit reprice both legs over spot, elapsed time and post-announcement volatility/skew scenarios. Attribute the effects of direction, curvature, volatility and decay, then reconcile to observed bids. A correct magnitude forecast can still lose money. These are project proposals. See the completed [chapter guide](NATENBERG.md).
 
 ## 0 DTE
 
