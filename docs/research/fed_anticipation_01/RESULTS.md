@@ -25,7 +25,7 @@ The [books](../../project/EDGE_PLAN.md) inform the structure. Sinclair and Mack 
 
 12 false alerts and 10 missed favourable statements. Recall 28.6%. Dropping individual years produced statement differences from −13.3 to +5.5 pp. The signal missed the 10 pp hurdle and period consistency requirements. Sixteen alerts also fall below the required 20. The interval still admits meaningful effects of either sign. Keep the specific failure without discarding policy prediction as a category.
 
-The 2026 calendar was kept separate. Six dates did not meet the stress rule. March and December met it but lacked the October 2025 CPI observation needed for the predeclared comparison. [BLS documents the gap](https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi.htm). Both were abstentions. No 2026 claim.
+The 2026 calendar was kept separate. Six dates did not meet the stress rule. March and December met it but lacked the October 2025 CPI observation needed for the predeclared comparison. [BLS documents the gap](https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm). Both were abstentions. No 2026 claim.
 
 ## From policy news to returns
 
