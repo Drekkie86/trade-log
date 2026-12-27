@@ -9,6 +9,7 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 | R-003 | Reprice the corrected V2 picks under more favorable costs | Diagnostic, not independent evidence | Zero commission and zero slippage did not make results positive; mid-fill/zero-commission OOS -$2,640. Closing record; `scripts/cost_diagnostic.py`. |
 | R-004 | Earnings-event or fewer-leg variants | Not run | Mentioned as unexecuted in closing record. No edge inferred. |
 | R-005 | New hypothesis | Not selected | Requires available-data inventory, economic rationale, a benchmark and frozen protocol before testing. |
+| AC-01 | [Stock autocorrelation](../research/ch15_stock_ac_01/RESULTS.md) | Exploratory, rejected and insufficient | 28 cohorts, 771 simulated fills. Q5 −9.62%, gap +0.33 points. Exit quality gate failed. |
 
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
