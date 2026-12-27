@@ -32,6 +32,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-27 · [U01 favourable resolution](../research/uncertainty_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 158 dated onsets, 60 relief labels, 15 distinct additional fiscal enactments. The stressed Fed contrast passed the numerical stock screen but depended on the comparator and news window. One disputed exit flips the combined original call replay. Insufficient evidence to reject rare effects generally. Preserve the lead for independent validation only. D-001 stands.
 
+2026-12-27 · [FA01 pre-meeting Fed forecast](../research/fed_anticipation_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 4/16 alerts versus 10/40 other stressed meetings. Three correct 2008 forecasts had no qualifying maturity. The only large gain in eight simulated entries followed a false alert. Limited power. Park this predictor and preserve U01 separately. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
