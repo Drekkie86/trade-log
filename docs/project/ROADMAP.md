@@ -2,6 +2,8 @@
 
 This is the working sequence for a possible future research restart. It supersedes historical roadmap instructions only for new workstream planning; it does not rewrite the V1 engineering record.
 
+**First milestone** — [demonstrate one net edge](EDGE_PLAN.md#what-counts-as-demonstrable) through G3. Begin with the [step-by-step plan](EDGE_PLAN.md#step-by-step-plan). No gate changes.
+
 | Gate | Deliverable | Exit condition |
 |---|---|---|
 | G0 — inventory | Read-only map of local and authorized data, reusable modules, historical failures and missing inputs | Reproduction plan feasible within an owner-approved time/data budget; no purchase implied |
