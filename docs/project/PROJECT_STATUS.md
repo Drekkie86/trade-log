@@ -1,6 +1,6 @@
 # Project status
 
-Updated: 27 December 2026 — mission and research principles adopted.
+Updated: 27 December 2026 — SPY exploratory screen completed.
 
 **[Mission](MISSION.md)** — Christiania exists to generate meaningful, sustainable financial returns through systematic options trading, by identifying, validating and exploiting genuine market opportunities while controlling the risk of capital loss.
 
@@ -13,12 +13,11 @@ Updated: 27 December 2026 — mission and research principles adopted.
 - The repository contains reusable research utilities, pricing and data integrations, backtest machinery, and archive history. Their fitness for a new hypothesis is not established by existence.
 - Default branch `main` was separately inspected at `bc1b561a0b3c696c70fd41baf4c41496b63e1bd2`. Do not deploy the November rewrite or merge it merely to consolidate documentation.
 
+- [SPY screen 01](../research/spy_screen_01/RESULTS.md) completed under a bounded owner authorization. Six exploratory filters, none advanced. No further experiment authorized.
+
 ## Unknown / blocked
-- Current authorized historical data and cache inventory, provider entitlements, reproducibility of old raw data and local environment: not yet checked.
-- No fresh hypothesis or test protocol approved. No current operational health or account status claimed.
-- No evidence of a strategy passing a genuinely untouched and executable holdout.
+- Verified the local SPY cache for this replay only. Other instruments, current entitlements and operational readiness remain unverified.
+- No strategy has passed an untouched executable holdout.
 
 ## Next action
-Complete the read-only inventory of authorized data, reusable components and gaps. Research: identify one economically motivated, falsifiable question after reviewing failed approaches and the available-data constraints. Engineering: inventory reusable components only; no new platform work. Validation: challenge the preregistration before holdout access.
-
-Next review: after a one-page research proposal covering ARCTIC and commercial feasibility and a reproducible data inventory exist. Update this document at meaningful milestones, recording the exact commit and evidence links.
+Mission Control should retain NO TRADE and archive this family. Any new experiment needs a separate rationale, unused evidence plan and approval. Other inventory work remains read-only.
