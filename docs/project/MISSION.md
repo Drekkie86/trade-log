@@ -4,6 +4,8 @@ Christiania exists to generate meaningful, sustainable financial returns through
 
 This is our objective. No strategy has demonstrated that it can deliver it. Research, engineering and operations serve this objective. The [current status](PROJECT_STATUS.md) and [decision register](DECISIONS.md) govern what work is authorized.
 
+**First research goal — demonstrate one repeatable, commercially meaningful edge after costs.** Seek difficult judgements where we can explain and test why our forecast should improve on the market. Follow the [forecasting plan and evidence requirements](EDGE_PLAN.md). No current strategy has cleared them.
+
 ## How we judge commercial value
 
 Preserve capital and avoid ruin. Seek repeatable returns after all costs, allocate capital according to risk, and automate or scale only when evidence and separate approval support it. Monitor whether an effect persists and keep looking for alternatives as opportunities decay.

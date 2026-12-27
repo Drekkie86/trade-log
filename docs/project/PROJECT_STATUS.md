@@ -1,6 +1,6 @@
 # Project status
 
-Updated: 27 December 2026 — SPY exploratory screen completed.
+Updated: 27 December 2026 — forecasting priority recorded after the [index study](../research/index_pressure_01/RESULTS.md).
 
 **[Mission](MISSION.md)** — Christiania exists to generate meaningful, sustainable financial returns through systematic options trading, by identifying, validating and exploiting genuine market opportunities while controlling the risk of capital loss.
 
@@ -16,8 +16,8 @@ Updated: 27 December 2026 — SPY exploratory screen completed.
 - [SPY screen 01](../research/spy_screen_01/RESULTS.md) completed under a bounded owner authorization. Six exploratory filters, none advanced. No further experiment authorized.
 
 ## Unknown / blocked
-- Verified the local SPY cache for this replay only. Other instruments, current entitlements and operational readiness remain unverified.
+- Historical replays used specific snapshots. Current coverage, entitlements and operational readiness require separate verification.
 - No strategy has passed an untouched executable holdout.
 
 ## Next action
-Mission Control should retain NO TRADE and archive this family. Any new experiment needs a separate rationale, unused evidence plan and approval. Other inventory work remains read-only.
+The first goal is a demonstrable net edge. Prepare the [G0 comparison](EDGE_PLAN.md#step-by-step-plan) of three difficult forecasting problems before proposing a test. Preserve NO TRADE and all prior dispositions. No new experiment approved.
