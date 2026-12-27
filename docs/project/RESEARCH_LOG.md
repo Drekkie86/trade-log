@@ -1,0 +1,30 @@
+# Research log
+
+Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_REVIEW_ENGINE_V1_2026-11-07.md). This index is not a new experiment or a re-run.
+
+| ID | Hypothesis / scope | Disposition | Key evidence |
+|---|---|---|---|
+| R-001 | V1 forecast versus market smile, debit/credit selection | Retired | First full backtest: 640 picks, -$26,579; index debit spreads drove the loss. See commit `5b5ee56` message and review. |
+| R-002 | V2 short premium using per-name trailing variance ratio | FAIL / retired | Quote-consistency-corrected run: 224 settled of 226 picks, -$13,817 total; OOS 127 picks, 70 expiry days, -$8,114. Calibration and cluster-bootstrap criteria failed. Closing record. |
+| R-003 | Reprice the corrected V2 picks under more favorable costs | Diagnostic, not independent evidence | Zero commission and zero slippage did not make results positive; mid-fill/zero-commission OOS -$2,640. Closing record; `scripts/cost_diagnostic.py`. |
+| R-004 | Earnings-event or fewer-leg variants | Not run | Mentioned as unexecuted in closing record. No edge inferred. |
+| R-005 | New hypothesis | Not selected | Requires available-data inventory, economic rationale, a benchmark and frozen protocol before testing. |
+
+All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
+
+## New experiment template (one per hypothesis)
+- [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
+- Separate predictions and rejection criteria for the statistical effect, option pricing and executable net return
+- [Commercial assessment](MISSION.md#how-we-judge-commercial-value) including net cash range, capital, fill frequency, drawdowns, fixed costs, break-even and opportunity cost. Agree on minimum reward and risk limits before testing
+- Conditions for decay or withdrawal and an independent reviewer’s confirmation plan using unused evidence
+- ID, date, author, theory and falsifiable prediction
+- Prior art and previous failed variants; trial-family ID and multiplicity budget
+- Data source/version/hash, permissions, time range, as-of semantics, exclusions
+- Universe, instrument/expiry/strike rules, benchmark and non-overlapping splits
+- Cost/fee/slippage/FX and executable fill assumptions; contract multiplier, assignment/settlement treatment
+- Primary estimand, dependence treatment, uncertainty, sample sufficiency, predeclared rejection/promotion thresholds
+- Exact code commit, run command, seed/settings, output paths and reproducibility notes
+- Observed results, limitations, independent verdict and decision
+- Status: IDEA / PREREGISTERED / EXPLORATORY / CONFIRMATORY PASS or FAIL / INCONCLUSIVE / RETIRED
+
+No holdout may be called untouched after it influences a model, parameter or trading rule. Do not replace failures by redefining the gate.

@@ -1,5 +1,9 @@
 # Christiania
 
+[Christiania’s mission](docs/project/MISSION.md) is to generate meaningful, sustainable net returns from systematic options trading while controlling capital risk.
+
+> **Research status:** the November V1/V2 engines are retired as trading sources. See [Mission Control](docs/project/README.md) and the [closing record](docs/reviews/HOSTILE_REVIEW_ENGINE_V1_2026-11-07.md#closing-record-2026-11-08-stop-decision). The description below is the historical one-pipeline implementation, not a claim of a validated edge.
+
 Finds defined-risk US option trades that pay the seller after the market's own
 pricing, costs and a stress shock, and proves — or disproves — that they make
 money by settling every recommendation at expiry.
