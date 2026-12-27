@@ -1,0 +1,103 @@
+panel (3690, 143) 2009-12-31 00:00:00 2024-08-29 00:00:00 missing ['APP', 'CRH', 'DASH', 'HOOD', 'MRSH', 'PLTR'] usable days 3689
+release records on calendar 8041 valid 7937 close stamps 2683
+shocks separated 4054 unclassified 303
+A early eligible 1488 paired n (control,target) [978, 510] issuers 132 Q 28 positive 12 means %, delta pp, CI [-0.1301 -0.6412] -0.5111 [-1.3359  0.2298]
+A late eligible 1608 paired n (control,target) [966, 642] issuers 141 Q 27 positive 17 means %, delta pp, CI [-0.2066  0.1451] 0.3517 [-0.4378  1.0694]
+annual pp [ 0.06   0.291 -0.608  1.194  0.2    0.84   0.527] yearCI [-0.1392  0.81  ] ex AMD TSLA 0.2784 ex best Q 0.2344
+drop one best 0.3193356349880089 target positive or hit % 47.19626168224299
+pre [-0.11647522  0.05627246]
+rx [3.43782882 4.12970071]
+instant [-0.01030514 -0.03608362]
+size adjusted pp 0.4217020131798443 paired cells 104 target net pp [ 0.04510159 -0.35489841] target CI [-0.4399  0.7526]
+B early eligible 3086 paired n (control,target) [2666, 420] issuers 137 Q 24 positive 24 means %, delta pp, CI [ 4.2142 27.3392] 23.125 [19.5889 26.6479]
+B late eligible 3644 paired n (control,target) [3053, 591] issuers 141 Q 27 positive 26 means %, delta pp, CI [ 6.5459 26.7046] 20.1587 [14.8979 25.3521]
+annual pp [10.695 25.4   17.246 10.593 27.205 25.311 26.162] yearCI [13.8112 25.9991] ex AMD TSLA 18.5275 ex best Q 19.3397
+drop one best 20.02223548079575 target positive or hit % 27.580372250423014
+by group means %       abs    right     left    wing    call     put     pred    base    brier     null
+g                                                                                     
+0  3.3673   3.8651   2.6531  0.5700  0.3378  0.2323   5.3780  8.2238   6.0487   6.1182
+1  6.0834  15.5668  12.0135  2.3471  1.2470  1.1002  24.5576  8.2750  19.9166  23.6763
+Brier forecast, benchmark 0.08297887086537485 0.0896588656234706 gain pp CI [0.3149 1.058 ]
+top 5 share wings 0.08209198632284107 largest issuer share 0.09502007504839982 target issuers 57
+mean wing per Q % [0.57333433 2.30495321]
+C early eligible 1366 paired n (control,target) [439, 927] issuers 134 Q 28 positive 14 means %, delta pp, CI [-0.0984 -0.0444] 0.0541 [-0.7846  0.8539]
+C late eligible 2240 paired n (control,target) [550, 1690] issuers 141 Q 27 positive 15 means %, delta pp, CI [-0.0433 -0.0003] 0.043 [-0.6541  0.6762]
+annual pp [-0.799  0.175  0.678 -0.12   0.691  0.463 -1.064] yearCI [-0.6046  0.5371] ex AMD TSLA 0.2168 ex best Q -0.0412
+drop one best 0.0058768281058149945 target positive or hit % 50.35502958579882
+rx [-6.92340007 -5.4025294 ]
+instant [-0.19300399 -0.14565214]
+size adjusted pp 0.20459079637744154 paired cells 112 target net pp [-0.10026047 -0.50026047] target CI [-0.4208  0.411 ]
+same firm 53 -0.041213083029181086 12
+            L0        L1        L2
+year                              
+2018  0.068743  0.069935  0.069882
+2019  0.083160  0.078029  0.077955
+2020  0.159754  0.074652  0.079563
+2021  0.052691  0.051779  0.052498
+2022  0.110182  0.105476  0.104910
+2023  0.105430  0.096758  0.099172
+2024  0.135279  0.121489  0.122544 L0    0.100753
+L1    0.084006
+L2    0.085209
+dtype: float64
+vol improvement pp CI [0.2202 5.0817]
+overlap 580 within 0.25pp 578 over 2pp 0
+overlap ET 377 abs return within .25pp 371 median absolute implied diff 2.0286264378402494
+max abs event {'ticker': 'AMD', 'd': Timestamp('2016-04-22 00:00:00'), 'move': 0.5229007633587786}
+A extremes -0.27347964055235763 0.4133546905712674 C extremes -0.30323925627589676 0.4151443098881935
+direct horizon and alignment audits passed
+issuer+Q out 1608 0.1375 two-way asymptotic SE pp 0.3822
+issuer+Q out 3644 -3.0135 two-way asymptotic SE pp 2.2924
+issuer+Q out 2240 0.1073 two-way asymptotic SE pp 0.3101
+issuer+Q hit 1711 -20.9425 two-way asymptotic SE pp 3.471
+calendar coverage 3690 gaps in prices 0
+EW earliest eligible 2024-02-22 00:00:00 peak rate for eligible high 0.5537280701754386
+EW 3393 210 2021-03-31 00:00:00 2026-09-24 00:00:00 1711 early 0 largest    t          d    r   iv
+ASTS 2024-05-15 68.6 24.7
+ASTS 2024-08-14 50.7 20.1
+early Empty DataFrame
+Columns: [past, ab, iv, gap, hit, beat]
+Index: [] {}
+late          past      ab      iv     gap     hit    beat
+hi                                                   
+False  3.3655  4.3533  5.4143 -1.0610  0.1452  0.3267
+True   8.8840  8.2114  9.8157 -1.6043  0.4024  0.3443 {True: 912, False: 799}
+later          past      ab      iv     gap     hit    beat
+hi                                                   
+False  3.3730  4.3960  5.4505 -1.0545  0.1484  0.3249
+True   8.8165  8.1028  9.7349 -1.6321  0.3915  0.3370 {True: 825, False: 748}
+hi 912 148 11 {'past': 8.884, 'ab': 8.2114, 'iv': 9.8157, 'gap': -1.6043, 'hit': 0.4024, 'beat': 0.3443} quarter [-2.28471 -0.85087] issuer [-2.18119 -1.06172] without -1.6382122905027932 drop top five -1.7477398015435501
+      size      mean
+yr                  
+2024   201 -0.857214
+2025   409 -1.912958
+2026   302 -1.683444
+cheap 368 113 11 {'past': 9.9738, 'ab': 7.297, 'iv': 8.0908, 'gap': -0.7938, 'hit': 0.3342, 'beat': 0.3886} quarter [-1.56165  0.05461] issuer [-1.56895 -0.05615] without -0.8186629526462395 drop top five -1.0947658402203857
+      size      mean
+yr                  
+2024    74  0.772973
+2025   194 -1.241753
+2026   100 -1.084000
+both size    317.000000
+mean     -0.937539
+Name: gap, dtype: float64
+within implied bucket hit difference weighted by smaller arm 0.037049059237711617
+2025 365 799
+2026 1164 547
+brier          loss0     loss1      gain
+yr                                
+2025  0.166656  0.167404 -0.000748
+2026  0.181653  0.181878 -0.000224 loss0    0.172751
+loss1    0.173286
+gain    -0.000535
+dtype: float64 [-0.00228  0.00121]
+ET date 2023-06-12 2026-05-28
+extreme     ticker announce_date  implied_move  realized_move
+156   NFLX    2023-10-18      3.095988       0.160548
+26    NVDA    2024-02-21      3.088537       0.164009
+51    AVGO    2024-06-12      3.066889       0.122687
+163   NFLX    2025-07-17      3.051163       0.050959
+24    NVDA    2023-08-23      3.039061       0.000997
+ET 507 54 realized/implied % 4.71976754547566 15.038599559056628 median debit 1334.9999999999998 <=100,150,300 [np.int64(0), np.int64(5), np.int64(41)]
+ET 495 54 realized/implied % 4.645407903279245 8.601629511633188 median debit 1312.4999999999998 <=100,150,300 [np.int64(0), np.int64(5), np.int64(41)]
+ET 493 54 realized/implied % 4.653157892164166 8.251328717344828 median debit 1312.4999999999995 <=100,150,300 [np.int64(0), np.int64(5), np.int64(41)]
