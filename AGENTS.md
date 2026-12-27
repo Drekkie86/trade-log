@@ -1,13 +1,13 @@
 # Christiania — repository working agreement
 
 ## Start every task
-1. Read [project status](docs/project/PROJECT_STATUS.md), [decisions](docs/project/DECISIONS.md), and [roadmap](docs/project/ROADMAP.md).
+1. Read the [mission and research principles](docs/project/MISSION.md), [project status](docs/project/PROJECT_STATUS.md), [decisions](docs/project/DECISIONS.md), and [roadmap](docs/project/ROADMAP.md).
 2. Confirm the actual checked-out branch and commit. The November closing record lives on `christiania-one-pipeline`; `main` is older. Do not equate latest research with deployed or merged software.
 3. Identify the workstream, one specific deliverable, and its acceptance criteria. Consult [research log](docs/project/RESEARCH_LOG.md) and [architecture map](docs/project/ARCHITECTURE.md) before touching related code.
 4. Ask before changing the strategy, activating a hypothesis, spending on data or infrastructure, deploying, interacting with a broker, or taking live financial risk.
 
 ## Operating rules
-- Research first. An engineering test pass is not evidence of positive expectancy. Preserve failures and negative results.
+- Aim for meaningful, sustainable net returns while protecting capital. Apply ARCTIC and the commercial assessment to every new proposal. Report the predicted effect, market pricing and executable economics separately. Research serves that financial objective. An engineering test pass is not evidence of positive expectancy. Preserve failures and negative results.
 - Keep the November stop decision in force unless the owner explicitly approves a new research brief. Do not use the retired engines as trade recommendation sources.
 - No automatic orders. No secrets, broker/account details, paid data, or personal financial information in Git or public issues.
 - Prefer small, reproducible experiments with already available, authorized data; do not assume provider subscriptions or historical caches are available.

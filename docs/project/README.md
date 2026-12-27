@@ -1,9 +1,12 @@
 # Christiania Mission Control
 
+Christiania exists to generate meaningful, sustainable financial returns through systematic options trading, by identifying, validating and exploiting genuine market opportunities while controlling the risk of capital loss.
+
 **Start here for any new chat, Codex task, or external review.** This is the cross-workstream navigation and governance layer, not a replacement for historical technical documentation.
 
 | Document | What it owns |
 |---|---|
+| [MISSION.md](MISSION.md) | Commercial objective, book principles, ARCTIC and economic assessment |
 | [PROJECT_STATUS.md](PROJECT_STATUS.md) | Current phase, evidence baseline, blockers and next action |
 | [DECISIONS.md](DECISIONS.md) | Durable decisions, including the stop decision |
 | [RESEARCH_LOG.md](RESEARCH_LOG.md) | Experiment evidence and hypotheses |

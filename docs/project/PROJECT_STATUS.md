@@ -1,8 +1,10 @@
 # Project status
 
-Updated: 27 December 2026 — workflow setup.
+Updated: 27 December 2026 — mission and research principles adopted.
 
-**Phase: research design / paused trading.** No validated live trading source. This setup does not authorize new subscriptions, deployment, paper execution or live orders.
+**[Mission](MISSION.md)** — Christiania exists to generate meaningful, sustainable financial returns through systematic options trading, by identifying, validating and exploiting genuine market opportunities while controlling the risk of capital loss.
+
+**Phase: G0 read-only inventory / paused trading.** No validated live trading source. This setup does not authorize new subscriptions, deployment, paper execution or live orders.
 
 ## Verified baseline
 - [PR #184](https://github.com/Drekkie86/trade-log/pull/184) is the unmerged one-pipeline rewrite, whose inspected 8 November head is `4ad990faf7cfa0bd6184ce192cc423a48ca7016f`.
@@ -17,6 +19,6 @@ Updated: 27 December 2026 — workflow setup.
 - No evidence of a strategy passing a genuinely untouched and executable holdout.
 
 ## Next action
-Mission Control: authorize a read-only research inventory. Research: identify one economically motivated, falsifiable question after reviewing failed approaches and the available-data constraints. Engineering: inventory reusable components only; no new platform work. Validation: challenge the preregistration before holdout access.
+Complete the read-only inventory of authorized data, reusable components and gaps. Research: identify one economically motivated, falsifiable question after reviewing failed approaches and the available-data constraints. Engineering: inventory reusable components only; no new platform work. Validation: challenge the preregistration before holdout access.
 
-Next review: after a one-page research proposal and a reproducible data inventory exist. Update this document at meaningful milestones, recording the exact commit and evidence links.
+Next review: after a one-page research proposal covering ARCTIC and commercial feasibility and a reproducible data inventory exist. Update this document at meaningful milestones, recording the exact commit and evidence links.

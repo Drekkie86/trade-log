@@ -8,6 +8,7 @@ Record dated decisions, rationale, evidence, status and what can reverse them. N
 | D-002 | 2026-12-27 | Working agreement | Use one Mission Control conversation for priorities and decisions; separate research, engineering, independent validation and operations sessions. GitHub stores durable handovers and evidence. |
 | D-003 | 2026-12-27 | Working agreement | Start at research design, not production construction. New strategy testing needs owner approval and a time-stamped protocol; no infrastructure spend or trading activation is part of this setup. |
 | D-004 | 2026-12-27 | Working agreement | Use the November branch as the inspected research baseline, with the older main branch treated as historical. Keep existing technical records and avoid unintended merges. |
+| D-005 | 2026-12-27 | Accepted by owner | Adopt the [commercial mission](MISSION.md) and Sinclair and Mack’s research principles. Evaluate proposals using ARCTIC, net economic value, capital risk, falsification and independent confirmation. Research serves sustainable financial returns. D-001 remains in force. G0 stays read-only. No strategy, spending, execution or gate change approved. Revisit by explicit owner decision. |
 
 ## New decision template
 - ID / date / proposer:

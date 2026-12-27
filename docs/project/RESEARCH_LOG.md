@@ -13,6 +13,10 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
+- [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
+- Separate predictions and rejection criteria for the statistical effect, option pricing and executable net return
+- [Commercial assessment](MISSION.md#how-we-judge-commercial-value) including net cash range, capital, fill frequency, drawdowns, fixed costs, break-even and opportunity cost. Agree on minimum reward and risk limits before testing
+- Conditions for decay or withdrawal and an independent reviewer’s confirmation plan using unused evidence
 - ID, date, author, theory and falsifiable prediction
 - Prior art and previous failed variants; trial-family ID and multiplicity budget
 - Data source/version/hash, permissions, time range, as-of semantics, exclusions
