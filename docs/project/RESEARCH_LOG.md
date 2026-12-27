@@ -30,6 +30,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-27 · [Financial continuation A3](../research/financial_continuation_02/RESULTS.md) · EXPLORATORY FAIL. In 42 additional financial firms the later stock contrast did not clear the frozen cost, interval or period checks. Same-date matched stocks produced 14 gains of at least 15% vs 12 in the target arm. Concentrated local simulation reproduced with incomplete exits. Park this variant. D-001 stands.
 
+2026-12-27 · [U01 favourable resolution](../research/uncertainty_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 158 dated onsets, 60 relief labels, 15 distinct additional fiscal enactments. The stressed Fed contrast passed the numerical stock screen but depended on the comparator and news window. One disputed exit flips the combined original call replay. Insufficient evidence to reject rare effects generally. Preserve the lead for independent validation only. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
