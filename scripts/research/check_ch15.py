@@ -74,6 +74,14 @@ class Screen(unittest.TestCase):
         self.assertIn("reject",result["decision"])
         self.assertEqual(ac.analyze(log,"q"),result)
 
+    def test_split_without_jump(self):
+        db=object.__new__(ac.Cache)
+        db.days=["2025-11-14","2025-11-17","2025-11-18"]
+        db.prices={"NFLX":[100,101,102]}
+        db.jumps={"NFLX":{}}
+        self.assertTrue(db.broken("NFLX",0,1))
+        self.assertFalse(db.broken("NFLX",1,2))
+
     def test_inventory(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)

@@ -110,7 +110,9 @@ class Cache:
             return {}
 
     def broken(self,s,i,j):
-        return None in self.prices[s][i:j+1] or any(i<k<=j for k in self.jumps[s])
+        # A split can change deliverables even if a vendor back-adjusted its closes.
+        return (None in self.prices[s][i:j+1] or any(i<k<=j for k in self.jumps[s])
+                or any(sym==s and self.days[i]<d<=self.days[j] for sym,d in SPLITS))
 
 
 def cycles(days):
@@ -337,6 +339,15 @@ def main():
     write_csv(args.out/"coverage.csv",list(db.inv.values()))
     print("Non-SPY inventory",len(db.inv),"instruments with paired sessions",
           sum(r["paired"]>0 for r in db.inv.values()),flush=True)
+    samples = []
+    for s in FUNDS+STOCKS:
+        files = [i for i,t in enumerate(db.days) if (args.cache/"option_eod"/s/(t+".json")).is_file()]
+        for i in sorted(set(files[:1]+files[len(files)//2:len(files)//2+1]+files[-1:])):
+            q = db.chain(s,i)
+            samples.append(dict(symbol=s,session=db.days[i],rows=len(q),
+                                has_calls=any(k[2]=="CALL" for k in q),
+                                has_puts=any(k[2]=="PUT" for k in q)))
+    write_csv(args.out/"chain_samples.csv",samples)
     if args.inventory_only: return
     log = replay(db)
     write_csv(args.out/"inventory.csv",list(db.inv.values()))
