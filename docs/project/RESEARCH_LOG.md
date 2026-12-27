@@ -20,6 +20,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 
 2026-12-27 · [Day limit](../research/h1_day_limit_01/RESULTS.md) · EXPLORATORY FAIL. Larger path dependent on AMD. Three independent mechanism ideas documented only. D-001 stands.
 
+2026-12-27 · [CS01](../research/customer_supplier_01/RESULTS.md) · Exploratory screen failed, 18 upgrades, insufficient for general inference. No options spend. D-001 stands.
+
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
