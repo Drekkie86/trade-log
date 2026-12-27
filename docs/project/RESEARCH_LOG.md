@@ -28,6 +28,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-27 · [Three mechanisms 01](../research/three_mechanisms_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. Earnings jump frequency predictable across issuers but no improvement on implied benchmark. Call gains concentrated in banks, severe exit censoring. Neither continuation nor reversal proxy cleared uncertainty gates. Separate 2026 check inconclusive. D-001 stands.
 
+2026-12-27 · [Financial continuation A3](../research/financial_continuation_02/RESULTS.md) · EXPLORATORY FAIL. In 42 additional financial firms the later stock contrast did not clear the frozen cost, interval or period checks. Same-date matched stocks produced 14 gains of at least 15% vs 12 in the target arm. Concentrated local simulation reproduced with incomplete exits. Park this variant. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
