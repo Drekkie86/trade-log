@@ -22,6 +22,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 
 2026-12-27 · [CS01](../research/customer_supplier_01/RESULTS.md) · Exploratory screen failed, 18 upgrades, insufficient for general inference. No options spend. D-001 stands.
 
+2026-12-27 · [IP01](../research/index_pressure_01/RESULTS.md) · Scheduled removal screen failed economic and coverage gates. No class-wide rejection. D-001 stands.
+
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
