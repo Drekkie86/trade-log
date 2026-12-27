@@ -14,6 +14,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 
 2026-12-27 · [H1 recovery ratio](../research/h1_universe_01/RATIO_RESULTS.md) · EXPLORATORY FAIL. Both primary paths depleted below minimum ticket. No selection advantage established. D-001 stands.
 
+2026-12-27 · [H1 survival diagnostic](../research/h1_universe_01/SURVIVAL_RESULTS.md) · EXPLORATORY FAIL. Fewer all-name trades despite larger historical payouts. Repeated AMD exposure. D-001 stands.
+
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
