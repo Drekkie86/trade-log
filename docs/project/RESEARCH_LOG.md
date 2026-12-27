@@ -12,6 +12,8 @@ Primary evidence: [November 2026 review and closing record](../reviews/HOSTILE_R
 | H1-48 | [Shared cash recovery replay](../research/h1_universe_01/RESULTS.md) | Exploratory, fragile | 35 sequential positions. One winner exceeded total net. Random priority median below cash. |
 | H1-48-S | [Selection attribution](../research/h1_universe_01/SELECTION_RESULTS.md) | Exploratory, inconclusive | Better entry qualification, no robust incremental return. |
 
+2026-12-27 · [H1 recovery ratio](../research/h1_universe_01/RATIO_RESULTS.md) · EXPLORATORY FAIL. Both primary paths depleted below minimum ticket. No selection advantage established. D-001 stands.
+
 All figures are historical modelled backtest results, not realized broker P&L. Quote-consistency, executable pricing, sample dependence, tail risk, costs, selection effects and settlement are mandatory review items.
 
 ## New experiment template (one per hypothesis)
