@@ -1,0 +1,7 @@
+# XM01 | Diagnostics following the first replay
+
+27 December 2026. Recorded after the sealed monthly rule and standalone simulations. Main account lost money. Both primary winners and all three qualifying profitable flagged purchases across the funds came from IWM. One standalone account was positive. The main and standalone paths share events, so the positive path cannot count as confirmation. Leave every filter unchanged.
+
+* Reconcile dated individual legs, premium cap, recorded bid marks, multiplier, fees, currency conversion, cash and contract timing with separate arithmetic. Check if a missing exit or the December 2025 archive cutoff affects the main result. Check forecast scale and signed scenario arithmetic from price history. Quantify zero bids and unverified exits.
+* Remove the best individual gain and the strongest year from the standalone IWM ledger. Show extra slippage, expiry-only diagnostic, signs by period and a within-IWM equal-count comparison from all its qualifying pairs (10,000 no-replacement selections, seed 185). Do not select any new fund or change any threshold. Compare observed gross P&L to friction.
+* Verify all flagged winners from the source records, including day volume, both quotes and what the account actually captured. Report why the portfolio missed any. Distinguish forecast error on the actual clock from the effect of execution costs and the cash cap. These are exploratory checks. No independent signoff.
