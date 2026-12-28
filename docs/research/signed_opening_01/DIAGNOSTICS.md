@@ -1,0 +1,7 @@
+# Additional diagnostics after identities, before returns
+
+The original direct and unsigned selections coincide. The frozen two-sided C overlap among eligible stocks is empty. Preserve all original paths. Before reading any subsequent quotes or returns, add these descriptive checks on the already locked names. They can explain a missed opportunity, never rescue the primary rule.
+
+- Independently of whether the USD 150 entry cap binds, show the cost and liquidation economics for each already selected position with only that cap removed at entry. Retain the prior-day screen, same selections, remaining market/OTM checks and total cash upper bound. This is a risk sensitivity to the inherited ticket limit, not a second selection policy. Report maximum debit and its share of initial cash.
+- Compare signed positive and negative prior-eligible series, as well as other feasible contracts of the same symbol and option type, for the March 28 entry and April 4 exit. Show within-side controls to reveal whether a broad directional shock explains the payoff. Treat count and money as diagnostics, never concurrent positions. Check the exact selected contract's observed TBT NBBO timeline against the two snapshot times, and decompose its categories. Complex orders cannot be assumed absent in cumulative summaries.
+- For coverage, show the effect of a stricter traded-entry and traded-exit check. Report quoted outcomes on the 31 March, 4 April and 10 April clocks where defined. No choosing a new exit from these diagnostics.
