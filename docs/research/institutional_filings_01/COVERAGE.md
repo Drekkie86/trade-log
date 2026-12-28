@@ -1,0 +1,3 @@
+# Coverage amendment before outcome linkage
+
+After the H-only inventory and before running either overlay or joining any new labels to returns, 92,018 mapped option rows across original submissions had a blank confidentiality field versus 66,116 explicit N and 1,439 Y. These are row counts across the source files before the calendar and completeness restrictions. This is substantial source selection. Preserve the protocol H as primary. Run one disclosure diagnostic Hwide, accepting blank as well as N and changing nothing else. It is not a competing primary or a way to infer an absent manager's true position. Also audit CUSIP checksum validity in the broad counts. Other thresholds and comparators remain fixed.
