@@ -1,0 +1,12 @@
+# IF01 extension | Does F predict large stock moves in other issuers?
+
+28 December 2026. **After** seeing the SC01 panel IF01 results and before combining any outside stock prices with F. F was concentrated in one issuer among affordable entries. Sustained higher firm participation after a split could mimic an information event. Use a much larger external stock panel to test the timing premise. This cannot test C, signed purchases, option pricing or portfolio P&L. No rule change, no independent time period.
+
+Reuse the 94 reports, calendar, minimum 12 and trailing 52 rolling weekly firm participation ranks of IF01. Keep both sides at least .75. Preserve every OCC screenable root in the capacity audit. Restrict the external test to S&P 500 members on the signal date, excluding all 32 SC01 stocks. Use [Johnbrick123/sp500-data](https://github.com/Johnbrick123/sp500-data/releases/tag/data) exact ticker, interval start inclusive and end exclusive, no retrospective substitutions. Keep GOOG distinct but report removing it because of GOOGL. Use split/dividend adjusted closes. Omit missing inputs or either endpoint and count them. No filtering by future membership or move size.
+
+Test the SC01 raw absolute 5% hurdle, entry at next session after signal and exit one session before target Friday or the preceding expiry session when Friday closed. Primary is the equally weighted mean by target week of the difference in hit frequency between flagged and unflagged. Compare pooled and 8-week circular date-block limits, 10,000 draws seed 185, 95% diagnostic intervals. Also compare absolute returns and a standardized extreme using twice the normal expected absolute move based on 60 prior daily log returns through signal and actual entry-to-exit sessions. Calculate the same-week difference within lagged-volatility quintiles using flagged counts as weights within a week. As a dependence diagnostic also remove issuer and week means via two-way fixed effects with two-way clustered standard errors. Split 2025 and 2026. Interpretation requires a consistent direction after conditioning on risk. Existence of large moves cannot establish underpricing. Do not select any variant or buy data on this basis.
+
+Release fingerprints (SHA-256)
+
+- prices.parquet 600dd2f649c1906c422ae1d5170abe123df2dff183e4112e6c6e5582bb38e164
+- membership_intervals.parquet a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b
