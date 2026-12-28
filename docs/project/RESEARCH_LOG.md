@@ -46,6 +46,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-28 · [SO01 signed opening demand](../research/signed_opening_01/RESULTS.md) · EXPLORATORY / ONE SIGNED DATE. No trade under the original premium limit. Signed and gross opening rankings chose the same SPY put. Relaxing the entry ceiling yielded +132.88% in the largest of 152 price analogues. All 61 same-day SPY puts in the comparison gained. Other dates lack signed coverage. Only 5/46 original opening buys had a 5–15 minute match in the sampled tape, which is delivered T+1. No demonstration of early information or repeatable net advantage. D-001 stands.
 
+2026-12-28 · [OV01 ordinary option volume](../research/ordinary_volume_01/RESULTS.md) · EXPLORATORY / PRIMARY BLOCKED. 152-week C1 timing lost 61.05%. Broader same-expiry top-fifth diagnostic lost 9.44% with six entries. Public SPY-only ranking on 116 dates lost 99.41%. The narrow uncapped profit depended on the known 2025 shock. No signed-order inference. Computer offline, original 48-name screen remains frozen and pending. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
