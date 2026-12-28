@@ -38,6 +38,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-28 · [WM01 large leveraged-fund changes](../research/whale_moves_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 28/546 vs 91/1,527 weekly extreme moves. 8/129 vs 18/336 priced monthly extremes. Six purchases, all losses, both covered XM01 gains excluded. The conditional replay lost 31.33% vs 7.35% for the matched baseline. Park this futures proxy. No inference about signed option orders. [Free data inventory](../research/whale_moves_01/INVENTORY.md). D-001 stands.
 
+2026-12-28 · [OF01 options activity](../research/options_activity_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 11/183 joint versus 83/1,703 other price-scaled extremes. Across 98 feasible joint entries the lower net and relative bounds were negative. The joint account gained 39.57% but lost 99.19% under slippage. High call and put volume gained 171.81% but lost 9.00% without the February 2020 SPY winner shared by both rules. Keep this as a forecast lead only. Nominally positive individual relative results do not establish positive net expectancy. Anonymous volume cannot identify institutional buyers. No independent confirmation. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
