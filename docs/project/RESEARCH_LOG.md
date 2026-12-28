@@ -40,6 +40,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-28 · [OF01 options activity](../research/options_activity_01/RESULTS.md) · EXPLORATORY / NO ADVANCEMENT. 11/183 joint versus 83/1,703 other price-scaled extremes. Across 98 feasible joint entries the lower net and relative bounds were negative. The joint account gained 39.57% but lost 99.19% under slippage. High call and put volume gained 171.81% but lost 9.00% without the February 2020 SPY winner shared by both rules. Keep this as a forecast lead only. Nominally positive individual relative results do not establish positive net expectancy. Anonymous volume cannot identify institutional buyers. No independent confirmation. D-001 stands.
 
+2026-12-28 · [SC01 Signal C in individual stocks](../research/signal_c_stocks_01/RESULTS.md) · EXPLORATORY TRANSFER FAILED / NO ADVANCEMENT. 33/432 vs 251/2,467 price-scaled extremes. Across 102 feasible alerts the average net was negative, even at screened midpoints. The literal transfer lost 79.26% over 16 purchases. Both the relative-price and large-print groups lost money. Four of six affordable extremes were Intel. Daily counts cannot identify signed institutional demand. Preserve the mechanism for genuinely different evidence, no retuning or spending. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both

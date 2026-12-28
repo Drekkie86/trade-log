@@ -1,0 +1,3 @@
+# Before linking outcomes | Public date quality
+
+28 December 2026. Prior to any forward link, the external archive date union incorrectly included closed sessions and omitted open sessions, including an anomalous 2022 calendar. Do not trade holidays or shift decisions onto a previous session due to absent data. Preserve initial external flags digest 71d09ade2f53dc0595ed17c4d18c5871fb569f0e3fc4b9ecddba71008e4f974e. For the sole external diagnostic, use the SPY session calendar already pinned for XM01 and leave missing chains missing. No alteration to C, prices or the primary 32-stock design. The primary calendar matched the SPY cross-check exactly. Public daily volume quality and unverifiable dates prevent treating that diagnostic as independent confirmation.
