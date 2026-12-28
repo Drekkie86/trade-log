@@ -48,6 +48,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-28 · [OV01 ordinary option volume](../research/ordinary_volume_01/RESULTS.md) · EXPLORATORY / PRIMARY BLOCKED. 152-week C1 timing lost 61.05%. Broader same-expiry top-fifth diagnostic lost 9.44% with six entries. Public SPY-only ranking on 116 dates lost 99.41%. The narrow uncapped profit depended on the known 2025 shock. No signed-order inference. Computer offline, original 48-name screen remains frozen and pending. D-001 stands.
 
+2026-12-28 · [AS01 historical pitch selection](../research/asymmetric_cases_01/RESULTS.md) · NO ADVANCEMENT / INSUFFICIENT. 44 development ideas, 52 later candidates. 11 selected in six active years, two large gains versus eight among 33 complete peers. Annual average spread −6.16 to −7.90 pp. Delayed stock proxy only. Retrospective summaries, issue dates and missing listings limit inference. D-001 stands.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
