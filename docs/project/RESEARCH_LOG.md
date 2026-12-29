@@ -50,6 +50,8 @@ All figures are historical modelled backtest results, not realized broker P&L. Q
 
 2026-12-28 · [AS01 historical pitch selection](../research/asymmetric_cases_01/RESULTS.md) · NO ADVANCEMENT / INSUFFICIENT. 44 development ideas, 52 later candidates. 11 selected in six active years, two large gains versus eight among 33 complete peers. Annual average spread −6.16 to −7.90 pp. Delayed stock proxy only. Retrospective summaries, issue dates and missing listings limit inference. D-001 stands.
 
+2026-12-29 · [DT01 SPXW 10:00 replication](../research/spxw_1000_01/RESULTS.md) · NO ADVANCEMENT. Confirmed unit correction matters on available derived panel through May 2024. Rolling published trio −1.04 bp on 681 complete dates versus +2.11 bp with 100× understated spread. Wider diagnostic −1.23 bp over 1,119 dates. No native listed quote validation or exact 2026 endpoint. Keep SHORT_DATED_REVIEW parked and D-001 in force.
+
 ## New experiment template (one per hypothesis)
 - For judgement-based research, attach the [forecast record](EDGE_PLAN.md#forecast-record-for-each-case) and separate evidence for skill, pricing and commercial capture. Log prior forecasts and updates without overwriting them.
 - [ARCTIC](MISSION.md#arctic-review) assessment and classification as risk premium, inefficiency or both
